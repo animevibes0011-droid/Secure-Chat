@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Secure Chat",
+  "description": "A secure, private real-time chatting app where users can match based on gender, age, and interests, converse in groups, and exchange end-to-end encrypted (E2EE) messages, images, and voice notes safely with active safety reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
